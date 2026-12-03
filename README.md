@@ -96,7 +96,7 @@ Natural language → **safe** Windows commands, refined over 5 versioned prompts
 <tr>
 <td width="50%" valign="top">
 
-### [🎁 Auction Microservices](https://github.com/leahlevovitz/doker_project_AI)
+### [🎁 Auction Microservices](https://github.com/leahlevovitz/docker_project_AI)
 Event-driven back end with an API Gateway, BFF and a **RabbitMQ Saga** for distributed checkout.
 
 <kbd>.NET</kbd> <kbd>RabbitMQ</kbd> <kbd>Redis</kbd> <kbd>MongoDB</kbd> <kbd>Docker</kbd>
@@ -122,7 +122,7 @@ MERN e-commerce with **JWT auth** and admin roles.
 </td>
 <td width="50%" valign="top">
 
-### [☁️ Serverless Catalog](https://github.com/leahlevovitz/aws-project) · [✅ Task Manager](https://github.com/leahlevovitz/project_pyton-Task-management)
+### [☁️ Serverless Catalog](https://github.com/leahlevovitz/aws-project) · [✅ Task Manager](https://github.com/leahlevovitz/project_python-Task-management)
 Angular SPA on **AWS Lambda + S3**, and a Django team task manager with roles.
 
 <kbd>Angular</kbd> <kbd>AWS</kbd> <kbd>Django</kbd>
